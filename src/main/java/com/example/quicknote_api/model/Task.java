@@ -5,6 +5,7 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.validation.constraints.NotBlank;
+import com.fasterxml.jackson.annotation.JsonProperty;
 
 @Entity
 
@@ -18,6 +19,7 @@ public class Task {
 
     private String description;
 
+    @JsonProperty("isCompleted")
     private boolean completed;
 
     // Getters and Setters

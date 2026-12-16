@@ -23,10 +23,12 @@ public class TaskService {
     }
 
     // Buscar tarea por ID
+
     public Task getTaskById(Long id) {
         return taskRepository.findById(id)
                 .orElseThrow(() ->
-                    new NoSuchElementException("Tarea no encontrada"));
+                    new NoSuchElementException(
+                        "No se encontró la tarea con ID " + id));
     }
 
     // Crear tarea
